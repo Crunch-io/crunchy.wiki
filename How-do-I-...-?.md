@@ -14,5 +14,7 @@ If you find that packages aren't being installed automatically (1) [let us know]
 
 The crunchy app will reload automatically if one of its files changes. If you wish to reload an application without making code changes, use a whitespace or comment change to an R file.
 
+http://docs.rstudio.com/shiny-server/#restarting-an-application discusses this further and seems to suggest that the process won't restart until all active sessions have ended.
+
 ## force the Crunchy app to refresh its cached data?
 TBA

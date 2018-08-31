@@ -13,7 +13,9 @@ One known reason that packages fail to install automatically is if they take a l
 
 ## force the Crunchy app to reload?
 
-The crunchy app will reload automatically if one of its files changes. If you wish to reload an application without making code changes, use a whitespace or comment change to an R file.
+The crunchy app will reload automatically if one of its files changes. If you wish to reload an application without making code changes, use a whitespace or comment change to an R file. However there can be a lag between when the edits are made and when the application actually restarts which can make debugging difficult. 
+
+The best way to ensure that the application actually restarts is to add an empty file called `restart.txt` to the app directory. Whenever the timestamp on this file changes, either by using the `touch` utility or editing the file, the app will immediately reload. This is especially useful if you are installing packages, or changing data files associated with the app. 
 
 http://docs.rstudio.com/shiny-server/#restarting-an-application discusses this further and seems to suggest that the process won't restart until all active sessions have ended.
 
